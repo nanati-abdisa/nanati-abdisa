@@ -9,7 +9,7 @@
       <img src="./assets/profile.png" alt="Nanati Abdisa" width="175" height="175" />
     </td>
     <td align="left" valign="middle">
-      <h1>Hi there, I'm Nanati Abdisa 👋</h1>
+      <h1>Hi , I'm Nanati Abdisa 👋</h1>
       <h3>✨ Junior Full Stack Developer &nbsp;|&nbsp; Computer Science Student</h3>
       <p>
         <a href="https://git.io/typing-svg">
